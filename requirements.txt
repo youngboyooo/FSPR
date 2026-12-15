@@ -1,0 +1,4 @@
+torch>=2.0
+diffusers>=0.30
+numpy
+Pillow
